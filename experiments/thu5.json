@@ -1,0 +1,23 @@
+{
+  "note": "Kết hợp ảnh synth ban ngày, dán thêm person/car vào bản sao ảnh thật, tăng imgsz 640, mở khóa backbone (freeze 0) và 800 iterations.",
+  "real": 3,
+  "synth": {"count": 180, "night": 0},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "scale": 0.3,
+    "translate": 0.1,
+    "mosaic": 0.3
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_car": 1,
+    "paste_person": 2
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}

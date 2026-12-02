@@ -1,0 +1,93 @@
+{
+  "name": "thu5",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Kết hợp ảnh synth ban ngày, dán thêm person/car vào bản sao ảnh thật, tăng imgsz 640, mở khóa backbone (freeze 0) và 800 iterations.",
+    "real": 3,
+    "synth": {
+      "count": 180,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.4,
+      "scale": 0.3,
+      "translate": 0.1,
+      "mosaic": 0.3
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_car": 1,
+      "paste_person": 2
+    },
+    "iterations": 800,
+    "imgsz": 640,
+    "freeze": 0
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 180,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 236,
+  "labels": "0e2679e47add",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 12,
+        "fp": 7,
+        "ap50": 60.9,
+        "recall": 42.9,
+        "precision": 63.2
+      },
+      "car": {
+        "support": 104,
+        "tp": 61,
+        "fp": 19,
+        "ap50": 70.4,
+        "recall": 58.7,
+        "precision": 76.2
+      },
+      "all": {
+        "support": 132,
+        "tp": 73,
+        "fp": 26,
+        "ap50": 65.7,
+        "recall": 55.3,
+        "precision": 73.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.2,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 3,
+        "ap50": 99.4,
+        "recall": 97.9,
+        "precision": 94.0
+      }
+    }
+  }
+}

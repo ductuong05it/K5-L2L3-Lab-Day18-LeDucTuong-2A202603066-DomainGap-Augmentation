@@ -1,0 +1,23 @@
+{
+  "note": "Từ thu5, tăng copies=2 cho ảnh thật (dán person/car), tăng real=4 và iterations=1200 để model hội tụ kỹ hơn ở imgsz 640.",
+  "real": 4,
+  "synth": {"count": 180, "night": 0},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "scale": 0.3,
+    "translate": 0.1,
+    "mosaic": 0.3
+  },
+  "offline": {
+    "copies": 2,
+    "apply_to": "real",
+    "paste_car": 1,
+    "paste_person": 2
+  },
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 0
+}
